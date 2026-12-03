@@ -14,6 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+![Visitor Count](https://count.getloli.com/@tttccc666-t?theme=moebooru&padding=6&scale=1&darkmode=auto)
+
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
@@ -28,3 +30,8 @@ Here are some ideas to get you started:
     src="https://raw.githubusercontent.com/tttccc666-t/tttccc666-t/output/github-snake.svg"
   />
 </picture>
+
+### 🫡 Self introduction
+Hello!. I'm **Fsun_God**, ....（This guy called Fsun_God is too lazy to tired to writing this README....  
+Tags: Chinese Mikufans(?) Student Minecraft VOCALOID and NOMONEY!!!!  
+May make English Grammar mistakes..... forgive me......  
